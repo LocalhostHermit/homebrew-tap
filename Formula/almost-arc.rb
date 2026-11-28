@@ -12,14 +12,17 @@ class AlmostArc < Formula
       # almost-arc: installs Almost Arc into your Zen profile (Homebrew wrapper).
       set -euo pipefail
 
-      # --beta: install the newest vX.Y.Z tag straight from GitHub. Tags that never
-      # became a Release (and so never reached Homebrew) are the beta channel.
+      # --beta: install the newest tag straight from GitHub: vX.Y.Z, or vX.Y.Z-beta.N
+      # (a beta for Release X.Y.Z, sorted before it). Tags that never became a
+      # Release (and so never reached Homebrew) are the beta channel.
       beta_install() {
         local repo="shree-venkatesh/Almost-Arc" tag tmp
         # (no backslashes: this text goes through a Ruby heredoc)
         tag="$(curl -fsSL "https://api.github.com/repos/$repo/tags?per_page=100" |
-          grep -o '"name": *"v[0-9]*[.][0-9]*[.][0-9]*"' | grep -o 'v[0-9.]*' |
-          sed 's/^v//' | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)" || true
+          grep -oE '"name": *"v[0-9]+[.][0-9]+[.][0-9]+(-beta[.][0-9]+)?"' |
+          grep -oE '[0-9]+[.][0-9]+[.][0-9]+(-beta[.][0-9]+)?' |
+          awk -F'[.-]' '{ b = (NF > 3) ? $5 : 999999; print $1, $2, $3, b, $0 }' |
+          sort -k1,1n -k2,2n -k3,3n -k4,4n | tail -n 1 | awk '{ print $5 }')" || true
         [ -n "$tag" ] || { echo "Couldn't find the latest tag on GitHub." >&2; exit 1; }
         tmp="$(mktemp -d)"
         trap "rm -rf '$tmp'" EXIT
