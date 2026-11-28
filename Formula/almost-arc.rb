@@ -3,6 +3,9 @@ class AlmostArc < Formula
   homepage "https://github.com/shree-venkatesh/Almost-Arc"
   url "https://github.com/shree-venkatesh/Almost-Arc/releases/download/v1.2.9/almost-arc-1.2.9.tar.gz"
   sha256 "d20aeec2efbce861a538fcae6d9412b743a83f9cfff6c9552be8a3cf470bb9fc"
+  # bumped when only the wrapper below changes, so `brew upgrade` rebuilds it
+  # (the release workflow drops it when it moves url / sha256 to a new release)
+  revision 1
   license "MPL-2.0"
 
   def install
