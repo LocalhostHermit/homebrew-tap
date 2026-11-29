@@ -64,7 +64,7 @@ class AlmostArc < Formula
         *)
           echo "Usage: almost-arc <command>"
           echo
-          echo "  install     Install Almost Arc into Zen again, e.g. after a Zen update (asks to quit Zen if it's open)"
+          echo "  install     Install Almost Arc into Zen again, e.g. if a Zen update switched it off (asks to quit Zen if it's open)"
           echo "  update      Get the latest Almost Arc from Homebrew and install it (asks to quit Zen if it's open)"
           echo "  uninstall   Remove Almost Arc from your Zen profile"
           echo "  --version   Print the installed version"
@@ -84,8 +84,8 @@ class AlmostArc < Formula
         almost-arc install
 
       Later, `almost-arc update` gets the newest Almost Arc and installs it.
-      Run `almost-arc install` again after every Zen update
-      (Zen updates remove the script loader).
+      If a Zen update ever switches it off (Zen shows a notice),
+      run `almost-arc install` again.
     EOS
   end
 
