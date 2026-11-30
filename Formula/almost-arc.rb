@@ -1,8 +1,8 @@
 class AlmostArc < Formula
   desc "Make Zen Browser look and behave like Arc"
   homepage "https://github.com/shree-venkatesh/Almost-Arc"
-  url "https://github.com/shree-venkatesh/Almost-Arc/releases/download/v1.3.3/almost-arc-1.3.3.tar.gz"
-  sha256 "6188ea2b2306be39425194dcb202e9e3961568a91d53de8b97e68eae49106a97"
+  url "https://github.com/shree-venkatesh/Almost-Arc/releases/download/v1.3.4/almost-arc-1.3.4.tar.gz"
+  sha256 "579ce153a2bb35b243fbd8e79e73c7be39498c8351b9a347c9b672066e635e15"
   license "MPL-2.0"
 
   def install
