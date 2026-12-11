@@ -1,8 +1,8 @@
 class Crdesk < Formula
   desc "Review your coding agent's changes locally, as change requests, instead of in GitHub PRs"
   homepage "https://github.com/shree-venkatesh/crdesk"
-  url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.3.0/crdesk-0.3.0.tar.gz"
-  sha256 "76ace5adb8f3d6c0a29a64502fcc73594dd0298e619af4cb85840997abdf6523"
+  url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.3.1/crdesk-0.3.1.tar.gz"
+  sha256 "d74fb786f46d277c887ebf2f2a4a1ea290606250a5f824473003ea5037a7c710"
   license "MIT"
 
   depends_on "node"
