@@ -3,28 +3,28 @@
 class Crdesk < Formula
   desc "Review your coding agent's changes locally, as change requests, instead of in GitHub PRs"
   homepage "https://crdesk.dev"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.0/crdesk-0.4.0-macos-arm64"
-      sha256 "0451324d26484dcbcf6ebfb2adeab966456dcd3b41244c35ac6170fa5f3314e1"
+      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.1/crdesk-0.4.1-macos-arm64"
+      sha256 "1a1a68a35d8348ac21377fdd263498e556f287359812283be31ecff873525e23"
     end
     on_intel do
-      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.0/crdesk-0.4.0-macos-x64"
-      sha256 "9ccc6a9287a5e3b9ce1cb714ef88e0a039b612ba2a24e69fb40e6a22b6ea7dd7"
+      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.1/crdesk-0.4.1-macos-x64"
+      sha256 "37e438e2c132acbfe47149b7140e89b55980eda898aee484cb70c03b7f94efb4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.0/crdesk-0.4.0-linux-arm64"
-      sha256 "6a2994b11ca85cba88b7fdb2250eeb685f08449c15f380f9c26b0790627ccaf7"
+      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.1/crdesk-0.4.1-linux-arm64"
+      sha256 "429aa00b4429955cfe2bb1bcf6b014c4325d72b664ae40b002c34c07f7bae16e"
     end
     on_intel do
-      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.0/crdesk-0.4.0-linux-x64"
-      sha256 "df34ccb0c999d124286c450c0ee8f1a93e8f76a79eee337140a36f19c50d33d9"
+      url "https://github.com/shree-venkatesh/crdesk/releases/download/v0.4.1/crdesk-0.4.1-linux-x64"
+      sha256 "db54a6292250bad93a92a1cf47dce73b3e0e18835ac6a328bbae990201dd17c1"
     end
   end
 
