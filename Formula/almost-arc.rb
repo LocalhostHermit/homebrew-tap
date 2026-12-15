@@ -1,7 +1,7 @@
 class AlmostArc < Formula
   desc "Make Zen Browser look and behave like Arc"
-  homepage "https://github.com/shree-venkatesh/Almost-Arc"
-  url "https://github.com/shree-venkatesh/Almost-Arc/releases/download/v1.3.6/almost-arc-1.3.6.tar.gz"
+  homepage "https://github.com/localhosthermit/Almost-Arc"
+  url "https://github.com/localhosthermit/Almost-Arc/releases/download/v1.3.6/almost-arc-1.3.6.tar.gz"
   sha256 "b9bfd382fd1b103ff7ffb2a2ca14462d4ab651763392bd1a3062a8825182b206"
   license "MPL-2.0"
 
@@ -16,7 +16,7 @@ class AlmostArc < Formula
       # (a beta for Release X.Y.Z, sorted before it). Tags that never became a
       # Release (and so never reached Homebrew) are the beta channel.
       beta_install() {
-        local repo="shree-venkatesh/Almost-Arc" tag tmp
+        local repo="localhosthermit/Almost-Arc" tag tmp
         # (no backslashes: this text goes through a Ruby heredoc)
         tag="$(curl -fsSL "https://api.github.com/repos/$repo/tags?per_page=100" |
           grep -oE '"name": *"v[0-9]+[.][0-9]+[.][0-9]+(-beta[.][0-9]+)?"' |

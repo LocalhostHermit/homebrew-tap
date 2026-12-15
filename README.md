@@ -1,15 +1,15 @@
-# shree-venkatesh/homebrew-tap
+# localhosthermit/homebrew-tap
 
-Homebrew formulae for shree-venkatesh's projects.
+Homebrew formulae for localhosthermit's projects.
 
 ```bash
-brew install shree-venkatesh/tap/<formula>
+brew install localhosthermit/tap/<formula>
 ```
 
 Or add the tap once and use short names:
 
 ```bash
-brew tap shree-venkatesh/tap
+brew tap localhosthermit/tap
 brew install <formula>
 ```
 
@@ -17,13 +17,13 @@ brew install <formula>
 
 | Formula | Description | Project |
 | --- | --- | --- |
-| `almost-arc` | Make Zen Browser look and behave like Arc | [Almost-Arc](https://github.com/shree-venkatesh/Almost-Arc) |
-| `crdesk` | Review your coding agent's changes locally, as change requests, instead of in GitHub PRs | [crdesk](https://github.com/shree-venkatesh/crdesk) |
+| `almost-arc` | Make Zen Browser look and behave like Arc | [Almost-Arc](https://github.com/localhosthermit/Almost-Arc) |
+| `crdesk` | Review your coding agent's changes locally, as change requests, instead of in GitHub PRs | [crdesk](https://github.com/localhosthermit/crdesk) |
 
 ### almost-arc
 
 ```bash
-brew install shree-venkatesh/tap/almost-arc
+brew install localhosthermit/tap/almost-arc
 almost-arc install        # quit Zen first
 ```
 
@@ -32,7 +32,7 @@ After `brew upgrade almost-arc`, and after every Zen update, run `almost-arc ins
 ### crdesk
 
 ```bash
-brew install shree-venkatesh/tap/crdesk
+brew install localhosthermit/tap/crdesk
 crdesk up                 # in a repo you want reviewed
 ```
 
