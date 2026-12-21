@@ -3,6 +3,9 @@ class AlmostArc < Formula
   homepage "https://github.com/localhosthermit/Almost-Arc"
   url "https://github.com/localhosthermit/Almost-Arc/releases/download/v1.3.6/almost-arc-1.3.6.tar.gz"
   sha256 "b9bfd382fd1b103ff7ffb2a2ca14462d4ab651763392bd1a3062a8825182b206"
+  # bumped when only the wrapper below changes, so `brew upgrade` rebuilds it
+  # (the release workflow drops it when it moves url / sha256 to a new release)
+  revision 1
   license "MPL-2.0"
 
   def install
@@ -55,8 +58,23 @@ class AlmostArc < Formula
           exec "#{libexec}/install.sh" "$@" ;;
         update|upgrade)
           shift
-          "#{HOMEBREW_PREFIX}/bin/brew" update
-          "#{HOMEBREW_PREFIX}/bin/brew" upgrade almost-arc
+          brew="#{HOMEBREW_PREFIX}/bin/brew"
+          "$brew" update
+          # Homebrew 6 refuses a formula from a tap you haven't trusted, which includes one installed
+          # before Homebrew 6. Then trust only this formula, as installing it by its full name does.
+          err="$(mktemp)"
+          if ! "$brew" upgrade almost-arc 2>"$err"; then
+            cat "$err" >&2
+            formula="$(grep -oE 'formula [^ ]+/[^ ]+/[^ ]+ from untrusted tap' "$err" | head -n 1 | awk '{ print $2 }')" || true
+            rm -f "$err"
+            [ -n "$formula" ] || exit 1
+            echo "Homebrew 6 upgrades only formulae you trust. Trusting $formula (this formula only, as installing it by that name does), then upgrading again."
+            "$brew" trust --formula "$formula"
+            "$brew" upgrade almost-arc
+          else
+            cat "$err" >&2
+            rm -f "$err"
+          fi
           # run the newly installed version's wrapper (passes --beta through)
           exec "#{HOMEBREW_PREFIX}/bin/almost-arc" install "$@" ;;
         uninstall) shift; exec "#{libexec}/uninstall.sh" "$@" ;;
