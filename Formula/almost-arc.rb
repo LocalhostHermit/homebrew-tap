@@ -1,11 +1,8 @@
 class AlmostArc < Formula
   desc "Make Zen Browser look and behave like Arc"
   homepage "https://github.com/localhosthermit/Almost-Arc"
-  url "https://github.com/localhosthermit/Almost-Arc/releases/download/v1.3.6/almost-arc-1.3.6.tar.gz"
-  sha256 "b9bfd382fd1b103ff7ffb2a2ca14462d4ab651763392bd1a3062a8825182b206"
-  # bumped when only the wrapper below changes, so `brew upgrade` rebuilds it
-  # (the release workflow drops it when it moves url / sha256 to a new release)
-  revision 1
+  url "https://github.com/LocalhostHermit/almost-arc/releases/download/v2.0.0/almost-arc-2.0.0.tar.gz"
+  sha256 "ea03e467708168f42a5bbdfc38c4ca78638f795898e72e744a237fe55a57acb1"
   license "MPL-2.0"
 
   def install
