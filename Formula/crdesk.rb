@@ -3,28 +3,28 @@
 class Crdesk < Formula
   desc "Review your coding agent's changes locally, as change requests, instead of in GitHub PRs"
   homepage "https://crdesk.dev"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.0/crdesk-0.5.0-macos-arm64"
-      sha256 "680e125ce836860bc80e67f33962368c7c322d518bb3f81b2fccbf02a54a6aa9"
+      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.1/crdesk-0.5.1-macos-arm64"
+      sha256 "57a8d1d2f8b3b155c2d51da055c6352844311d8458a5df2b6bbea4fa93b5d4ab"
     end
     on_intel do
-      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.0/crdesk-0.5.0-macos-x64"
-      sha256 "70670b7afd154cca203360f5cae298bb5b98e16d99c653b533cc101895df9116"
+      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.1/crdesk-0.5.1-macos-x64"
+      sha256 "75618b606abef19d6e495fa86409df3c9c9f86b269d8a724aec35d51465325c1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.0/crdesk-0.5.0-linux-arm64"
-      sha256 "b6330797b690f022b31c772466e234e04e1eebba7f22b36d468e42d3dc8de0ca"
+      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.1/crdesk-0.5.1-linux-arm64"
+      sha256 "893cf48d3e824425865ae6f7c10d280b86a95e5c3070986d0e60d6d4c8f8d68d"
     end
     on_intel do
-      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.0/crdesk-0.5.0-linux-x64"
-      sha256 "7d1e4b85a1d03f7c23fd0634880567ff5cd69f899abbca537eecf184c786c9c4"
+      url "https://github.com/LocalhostHermit/crdesk/releases/download/v0.5.1/crdesk-0.5.1-linux-x64"
+      sha256 "fa0d3028b81cb6ab4c4f65e6324f96eee9ef6a0554e04096ac9e22a6df38201f"
     end
   end
 
